@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Film play triangle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,31 L71,54 L38,77 Z" />
+    <!-- Vertical clip bar -->
+    <path
+        android:fillColor="#CCFFFFFF"
+        android:pathData="M67,33 L73,33 Q76,33 76,36 L76,72 Q76,75 73,75 L67,75 Q64,75 64,72 L64,36 Q64,33 67,33 Z" />
+    <!-- Viral spark dot -->
+    <path
+        android:fillColor="#FDE047"
+        android:pathData="M78,24 L80,29 L85,31 L80,33 L78,38 L76,33 L71,31 L76,29 Z" />
+</vector>
